@@ -1,0 +1,20 @@
+body{
+   background-color: rgb(226, 224, 224); 
+   font-family: Georgia, 'Times New Roman', Times, serif;
+   margin: 0;
+   text-align: center;
+}
+header{
+    background-color: rgb(255, 220, 239);
+    color: black;
+    padding: 20px;
+}
+
+h1{
+    color: rgb(76, 28, 28);
+}
+
+nav{
+    padding: 50px;
+    color: rgb(80, 32, 32);
+}
